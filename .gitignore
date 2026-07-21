@@ -6,3 +6,4 @@ ai_merchant_rules.json
 .env
 *.pdf
 streamlit*.log
+.streamlit/

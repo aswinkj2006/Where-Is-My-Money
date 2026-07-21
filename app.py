@@ -162,6 +162,11 @@ custom_rules = load_custom_rules(RULES_FILE)
 transactions = categorise_transactions(parsed.transactions, custom_rules)
 ai_cache = load_ai_cache(AI_RULES_FILE)
 groq_key = os.getenv("GROQ_API_KEY", "")
+try:
+    if not groq_key and "GROQ_API_KEY" in st.secrets:
+        groq_key = st.secrets["GROQ_API_KEY"]
+except Exception:
+    pass
 statement_id = hashlib.sha256(contents).hexdigest()
 ai_report: str | None = st.session_state.get(f"groq_report_{statement_id}")
 
@@ -249,7 +254,7 @@ with ai_tab:
     st.info("On the first analysis of a new merchant, the app sends its statement description and amount examples to Groq. Your manual corrections always override the AI memory.")
     if st.button("Rebuild this statement's AI report", type="primary", use_container_width=True):
         if not groq_key:
-            st.warning("Add GROQ_API_KEY to the local .env file first.")
+            st.warning("Add GROQ_API_KEY to your Streamlit secrets or local .env file first.")
         else:
             try:
                 with st.spinner("Groq is rebuilding the report..."):
