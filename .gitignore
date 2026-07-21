@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+merchant_rules.json
+ai_merchant_rules.json
+.env
+*.pdf
+streamlit*.log
