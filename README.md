@@ -165,6 +165,10 @@ Open `http://localhost:8501`.
 6. Open **Goals** and enter a target, monthly earnings, and expected spending.
 7. Open **AI categoriser** to explain that Groq decisions are remembered locally and user corrections override them.
 
+## 🤖 Built with AI (Codex & GPT-5.6)
+
+This entire project was designed and built from the ground up using **Codex** and **GPT-5.6**. The development process relied exclusively on natural language prompting—instructing the AI on the required features, architecture, and logic. The AI successfully generated this complete, functional, and testable product with very minimal errors, highlighting the incredible speed and capability of modern LLMs in software engineering.
+
 ## Known limitations
 
 - No PDF parser can guarantee perfect extraction from every possible bank format.
