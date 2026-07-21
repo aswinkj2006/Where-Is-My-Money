@@ -1,4 +1,4 @@
-# Where Did It Go? 💸
+# Where's My Money? 💸
 
 > Turn a bank statement into an understandable spending story — privately, in seconds.
 
